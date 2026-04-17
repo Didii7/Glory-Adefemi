@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Glory Adefemi — Creative Graphic Designer. Brand Identity, Social Media Design, Motion Graphics, Logo Design. Nigeria."
+    />
+    <title>Glory Adefemi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+</head>
+  <body>
+    <!-- NAV -->
+    <nav class="navbar navbar-expand-lg">
+      <div class="container d-flex align-items-center justify-content-between">
+        <a
+          class="navbar-brand"
+          href="#"
+          onclick="
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            return false;
+          "
+          >Glory <em>Adefemi</em></a
+        >
+        <!-- Desktop nav -->
+        <div class="desktop-nav d-none d-lg-flex align-items-center gap-1">
+          <ul class="navbar-nav align-items-center gap-1 me-3 mb-0">
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#work">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#more">More</a></li>
+          </ul>
+          <button
+            class="btn-hire-nav"
+            onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })"
+          >
+            Contact Me
+          </button>
+        </div>
+        <!-- Mobile animated hamburger -->
+        <button class="hb-toggle d-lg-none" id="hbToggle" aria-label="Toggle menu">
+          <span class="hb-bar"></span>
+          <span class="hb-bar"></span>
+          <span class="hb-bar"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- FULLSCREEN MOBILE OVERLAY -->
+    <div class="mob-overlay" id="mobOverlay">
+      <button class="mob-close-btn" id="mobCloseBtn" aria-label="Close menu"><i class="bi bi-x"></i></button>
+      <ul class="mob-nav-list">
+        <li><a class="mob-nav-link" href="#about" data-mob-link>About</a></li>
+        <li><a class="mob-nav-link" href="#work" data-mob-link>Projects</a></li>
+        <li><a class="mob-nav-link" href="#more" data-mob-link>More</a></li>
+        <li><a class="mob-nav-link" href="#contact" data-mob-link>Contact</a></li>
+      </ul>
+      <div class="mob-overlay-contact">
+        <button
+          class="btn-hire-nav"
+          onclick="
+            closeMobNav();
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+          "
+        >
+          Contact Me
+        </button>
+      </div>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+      <div class="container hero-inner">
+        <div class="hero-badge"><span class="badge-dot"></span>Available for freelance &amp; full-time</div>
+        <h1>BOLD<br /><span class="h-outline">VISUAL</span><br /><span class="h-accent">STORIES</span></h1>
+        <div class="hero-bottom">
+          <p class="hero-desc">
+            Hi, I'm Glory Adefemi — a multifaceted creative with 6 years of experience turning ideas into captivating
+            visuals. Based in Nigeria, designing for the world.
+          </p>
+          <div class="hero-ctas">
+            <button class="btn-hero" onclick="document.getElementById('work').scrollIntoView({ behavior: 'smooth' })">
+              View Projects
+            </button>
+            <button
+              class="btn-hero"
+              onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })"
+            >
+              Get In Touch
+            </button>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-num">6+</div>
+              <div class="stat-label">Yrs Exp.</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">80+</div>
+              <div class="stat-label">Projects</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">40+</div>
+              <div class="stat-label">Clients</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="mqsec" aria-hidden="true">
+      <div class="mq-wrap">
+        <div class="mq-track">
+          <div class="m-item">
+            <span class="m-text">Brand Identity Design</span
+            ><span class="m-sep"><i class="bi bi-pentagon-fill"></i></span>
+          </div>
+          <div class="m-item">
+            <span class="m-text">Brand Content Creation</span
+            ><span class="m-sep"><i class="bi bi-file-richtext-fill"></i></span>
+          </div>
+          <div class="m-item">
+            <span class="m-text">Social Media Design</span><span class="m-sep"><i class="bi bi-camera-fill"></i></span>
+          </div>
+          <div class="m-item">
+            <span class="m-text">Motion Graphics</span><span class="m-sep"><i class="bi bi-play-circle-fill"></i></span>
+          </div>
+          <div class="m-item">
+            <span class="m-text">Logo Design</span><span class="m-sep"><i class="bi bi-vector-pen"></i></span>
+          </div>
+          <div class="m-item">
+            <span class="m-text">Editorial Graphics</span><span class="m-sep"><i class="bi bi-newspaper"></i></span>
+          </div>
+          <div class="m-item">
+            <span class="m-text">Rebranding</span><span class="m-sep"><i class="bi bi-arrow-repeat"></i></span>
+          </div>
+          <div class="m-item">
+            <span class="m-text">Poster Design</span><span class="m-sep"><i class="bi bi-image-fill"></i></span>
+          </div>
+          <div class="m-item">
+            <span class="m-text">Brand Identity Design</span
+            ><span class="m-sep"><i class="bi bi-pentagon-fill"></i></span>
+          </div>
+          <div class="m-item">
+            <span class="m-text">Brand Content Creation</span
+            ><span class="m-sep"><i class="bi bi-file-richtext-fill"></i></span>
+          </div>
+          <div class="m-item">
+            <span class="m-text">Social Media Design</span><span class="m-sep"><i class="bi bi-camera-fill"></i></span>
+          </div>
+          <div class="m-item">
+            <span class="m-text">Motion Graphics</span><span class="m-sep"><i class="bi bi-play-circle-fill"></i></span>
+          </div>
+          <div class="m-item">
+            <span class="m-text">Logo Design</span><span class="m-sep"><i class="bi bi-vector-pen"></i></span>
+          </div>
+          <div class="m-item">
+            <span class="m-text">Editorial Graphics</span><span class="m-sep"><i class="bi bi-newspaper"></i></span>
+          </div>
+          <div class="m-item">
+            <span class="m-text">Rebranding</span><span class="m-sep"><i class="bi bi-arrow-repeat"></i></span>
+          </div>
+          <div class="m-item">
+            <span class="m-text">Poster Design</span><span class="m-sep"><i class="bi bi-image-fill"></i></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about-sec spad" id="about">
+      <div class="container">
+        <div class="row g-5 align-items-center" style="row-gap: 3rem !important; column-gap: 0">
+          <div class="col-lg-5 reveal" style="padding-right: 2rem">
+            <div class="stack-outer">
+              <div class="location-tag">
+                <i class="bi bi-geo-alt-fill text-warning me-1"></i>Nigeria &middot; Open to Remote
+              </div>
+              <div class="stack-wrap" id="stackWrap">
+                <div class="stack-card"><img src="images/about-1.jpeg" alt="Glory" /></div>
+                <div class="stack-card"><img src="images/about-2.jpeg" alt="Creative" /></div>
+                <div class="stack-card"><img src="images/about-3.jpeg" alt="Nigeria" /></div>
+                <div class="stack-card"><img src="images/about-4.jpeg" alt="Studio" /></div>
+                <div class="swiper-arrows">
+                  <button class="sw-btn" id="aboutPrev"><i class="bi bi-chevron-left"></i></button>
+                  <button class="sw-btn" id="aboutNext"><i class="bi bi-chevron-right"></i></button>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-dots" id="aboutDots"></div>
+            <p class="stack-hint">← Drag or swipe →</p>
+          </div>
+          <div class="col-lg-7 reveal rd1" style="padding-left: 2rem">
+            <div class="slabel">About Glory</div>
+            <h2 class="stitle mb-4">Multifaceted creative,<br /><em>visual storyteller.</em></h2>
+            <p class="about-desc">
+              Hey, I'm Glory — you can also call me Kavod. A creative graphic designer with a deep passion for visual
+              storytelling and 6 years of hands-on experience in art and design.
+            </p>
+            <p class="about-desc">
+              I thrive on transforming ideas into captivating visuals — from brand identities and social media content
+              to motion graphics and editorial design. Currently serving as Creative Design Director at Psalms
+              Productions, Ibadan.
+            </p>
+            <p class="about-desc mb-4">
+              Available for freelance projects and remote full-time opportunities worldwide.
+            </p>
+            <div>
+              <span class="spill">Social Media Design</span><span class="spill">Brand Identity</span
+              ><span class="spill">Motion Graphics</span><span class="spill">Logo Design</span
+              ><span class="spill">Editorial Design</span><span class="spill">Poster Design</span
+              ><span class="spill">Adobe Photoshop</span><span class="spill">Rebranding</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS — v12 -->
+    <div class="work-sec" id="work">
+      <div class="work-sec-header">
+        <div class="container">
+          <div class="d-flex align-items-end justify-content-between flex-wrap gap-3 reveal">
+            <div>
+              <div class="slabel">Projects</div>
+              <h2 class="stitle">The craft, <em>revealed</em></h2>
+            </div>
+            <a
+              href="https://www.behance.net/gloryadefemi"
+              target="_blank"
+              rel="noopener"
+              class="btn-hero text-decoration-none"
+              style="font-size: 0.72rem; padding: 0.7rem 1.6rem"
+            >
+              All on Behance <i class="bi bi-arrow-up-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- DESKTOP SCENES (hidden on mobile) -->
+      <div class="work-scenes-desktop">
+        <div
+          class="work-scene"
+          style="background-image: url(&quot;images/project-1.jpeg&quot;); background-attachment: fixed"
+        >
+          <div class="work-scene-overlay"></div>
+          <div class="work-scene-body">
+            <div class="container">
+              <div class="work-scene-cat">Social Media Design</div>
+              <a
+                class="work-scene-title"
+                href="https://www.behance.net/gallery/219929719/Social-Media-Design-Beloveth-Spa"
+                target="_blank"
+                rel="noopener"
+                >BELOVETH SPA</a
+              >
+              <p class="work-scene-desc">
+                A complete social media visual system crafted for Beloveth Spa — transporting audiences into a world of
+                calm and luxury. Calming colours build trust; consistent branding drives recognition across every post.
+              </p>
+              <div class="work-scene-tags">
+                <span class="wtag">Social Media</span><span class="wtag">Brand Consistency</span
+                ><span class="wtag">Visual Identity</span><span class="wtag">9-Slide Visuals</span>
+              </div>
+              <a
+                class="work-scene-link"
+                href="https://www.behance.net/gallery/219929719/Social-Media-Design-Beloveth-Spa"
+                target="_blank"
+                rel="noopener"
+                >View on Behance <i class="bi bi-arrow-up-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="work-divider"></div>
+
+        <div
+          class="work-scene"
+          style="background-image: url(&quot;images/project-2.jpeg&quot;); background-attachment: fixed"
+        >
+          <div class="work-scene-overlay"></div>
+          <div class="work-scene-body">
+            <div class="container">
+              <div class="work-scene-cat">Logo &amp; Brand Identity</div>
+              <a
+                class="work-scene-title"
+                href="https://www.behance.net/gallery/242778063/Logo-Brand-Identity-Design-BCraft-Music"
+                target="_blank"
+                rel="noopener"
+                >BCRAFT MUSIC</a
+              >
+              <p class="work-scene-desc">
+                A complete visual identity system for BCraft Music — a distinctive logomark paired with cohesive brand
+                guidelines that communicate energy, creativity, and professionalism true to the artist's vision.
+              </p>
+              <div class="work-scene-tags">
+                <span class="wtag">Logo Design</span><span class="wtag">Brand Guidelines</span
+                ><span class="wtag">Colour Palette</span><span class="wtag">Typography System</span>
+              </div>
+              <a
+                class="work-scene-link"
+                href="https://www.behance.net/gallery/242778063/Logo-Brand-Identity-Design-BCraft-Music"
+                target="_blank"
+                rel="noopener"
+                >View on Behance <i class="bi bi-arrow-up-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="work-divider"></div>
+
+        <div
+          class="work-scene"
+          style="background-image: url(&quot;images/project-3.jpeg&quot;); background-attachment: fixed"
+        >
+          <div class="work-scene-overlay"></div>
+          <div class="work-scene-body">
+            <div class="container">
+              <div class="work-scene-cat">Motion Graphics</div>
+              <a
+                class="work-scene-title"
+                href="https://www.behance.net/gallery/242727881/Pizza-Novar-10s-Motion-Graphics-Promo"
+                target="_blank"
+                rel="noopener"
+                >PIZZA NOVAR</a
+              >
+              <p class="work-scene-desc">
+                A punchy 10-second motion graphics promo for Pizza Novar — capturing the brand's bold energy in a tight,
+                social-ready format. Designed to stop the scroll and leave a flavourful first impression.
+              </p>
+              <div class="work-scene-tags">
+                <span class="wtag">Animation</span><span class="wtag">10s Promo</span
+                ><span class="wtag">Brand Motion</span><span class="wtag">Social Format</span>
+              </div>
+              <a
+                class="work-scene-link"
+                href="https://www.behance.net/gallery/242727881/Pizza-Novar-10s-Motion-Graphics-Promo"
+                target="_blank"
+                rel="noopener"
+                >View on Behance <i class="bi bi-arrow-up-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="work-divider"></div>
+
+        <div
+          class="work-scene"
+          style="background-image: url(&quot;images/project-4.jpeg&quot;); background-attachment: fixed"
+        >
+          <div class="work-scene-overlay"></div>
+          <div class="work-scene-body">
+            <div class="container">
+              <div class="work-scene-cat">Editorial Design / Magazine Cover</div>
+              <a
+                class="work-scene-title"
+                href="https://www.behance.net/gallery/210839107/Editorial-Design-Magazine-Covers"
+                target="_blank"
+                rel="noopener"
+                >MAGAZINE COVERS</a
+              >
+              <p class="work-scene-desc">
+                Striking editorial covers balancing bold typography with clean compositional hierarchy. Each cover tells
+                a story at a glance — compelling enough to stop a reader in their tracks and demand attention.
+              </p>
+              <div class="work-scene-tags">
+                <span class="wtag">Editorial Layout</span><span class="wtag">Typography</span
+                ><span class="wtag">Print-Ready</span><span class="wtag">Cover Design</span>
+              </div>
+              <a
+                class="work-scene-link"
+                href="https://www.behance.net/gallery/210839107/Editorial-Design-Magazine-Covers"
+                target="_blank"
+                rel="noopener"
+                >View on Behance <i class="bi bi-arrow-up-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- /.work-scenes-desktop -->
+
+      <!-- MOBILE CARD GRID (≤768px only) -->
+      <div class="work-mobile-grid">
+        <div class="mob-pgrid">
+          <div class="mob-pcard" onclick="openMobM('spa')">
+            <div class="mob-pthumb">
+              <img src="images/project-1.jpeg" alt="Beloveth Spa" />
+              <div class="mob-ptag-w"><span class="mob-ptag">Social Media</span></div>
+            </div>
+            <div class="mob-pbody">
+              <div class="mob-pcat">Social Media Design</div>
+              <div class="mob-ptitle">Beloveth Spa</div>
+              <div class="mob-pfooter">
+                <span class="mob-pyear">2025</span>
+                <div class="mob-parrow"><i class="bi bi-arrow-up-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mob-pcard" onclick="openMobM('bcraft')">
+            <div class="mob-pthumb">
+              <img src="images/project-2.jpeg" alt="BCraft Music" />
+              <div class="mob-ptag-w"><span class="mob-ptag">Brand Identity</span></div>
+            </div>
+            <div class="mob-pbody">
+              <div class="mob-pcat">Logo &amp; Brand Identity</div>
+              <div class="mob-ptitle">BCraft Music</div>
+              <div class="mob-pfooter">
+                <span class="mob-pyear">2025</span>
+                <div class="mob-parrow"><i class="bi bi-arrow-up-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mob-pcard" onclick="openMobM('pizza')">
+            <div class="mob-pthumb">
+              <img src="images/project-3.jpeg" alt="Pizza Novar" />
+              <div class="mob-ptag-w"><span class="mob-ptag">Motion</span></div>
+            </div>
+            <div class="mob-pbody">
+              <div class="mob-pcat">Motion Graphics</div>
+              <div class="mob-ptitle">Pizza Novar</div>
+              <div class="mob-pfooter">
+                <span class="mob-pyear">2025</span>
+                <div class="mob-parrow"><i class="bi bi-arrow-up-right"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mob-pcard" onclick="openMobM('magazine')">
+            <div class="mob-pthumb">
+              <img src="images/project-4.jpeg" alt="Magazine Covers" />
+              <div class="mob-ptag-w"><span class="mob-ptag">Editorial</span></div>
+            </div>
+            <div class="mob-pbody">
+              <div class="mob-pcat">Editorial Design</div>
+              <div class="mob-ptitle">Magazine Covers</div>
+              <div class="mob-pfooter">
+                <span class="mob-pyear">2024</span>
+                <div class="mob-parrow"><i class="bi bi-arrow-up-right"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mob-work-more">
+          <a
+            href="https://www.behance.net/gloryadefemi"
+            target="_blank"
+            rel="noopener"
+            class="btn-hero text-decoration-none"
+            style="font-size: 0.74rem; padding: 0.8rem 1.8rem"
+            >View More on Behance <i class="bi bi-arrow-up-right"></i
+          ></a>
+        </div>
+      </div>
+      <!-- /.work-mobile-grid -->
+
+      <!-- v9: desktop view-more bar -->
+      <div class="work-more-btn" style="display: block">
+        <a
+          href="https://www.behance.net/gloryadefemi"
+          target="_blank"
+          rel="noopener"
+          class="btn-hero text-decoration-none"
+          style="font-size: 0.75rem; padding: 0.8rem 2rem"
+          >View More on Behance <i class="bi bi-arrow-up-right"></i
+        ></a>
+      </div>
+    </div>
+    <!-- /.work-sec -->
+
+    <div class="mob-pmodal" id="mob-modal-spa">
+      <div class="mob-mbox">
+        <div class="mob-mtop">
+          <div class="mob-mpull"></div>
+          <button class="mob-mclose" onclick="closeMobM('spa')"><i class="bi bi-x"></i></button>
+        </div>
+        <div class="mob-mhero"><img src="images/project-1.jpeg" alt="Beloveth Spa" /></div>
+        <div class="mob-mpad">
+          <div class="mob-mcat">Social Media Design</div>
+          <div class="mob-mtitle">Social Media Design — Beloveth Spa</div>
+          <div class="mob-mdesc">
+            <p>
+              A complete social media visual system crafted for Beloveth Spa. Calming colours build trust; consistent
+              branding drives recognition across every post and template.
+            </p>
+            <p>Transporting audiences into a world of calm and luxury through purposeful, cohesive design.</p>
+          </div>
+          <div class="mob-mlab">Project Details</div>
+          <div class="mob-mrow"><span>Client</span><span>Beloveth Beauty World</span></div>
+          <div class="mob-mrow"><span>Category</span><span>Social Media</span></div>
+          <div class="mob-mrow"><span>Tool</span><span>Adobe Photoshop</span></div>
+          <div class="mob-mrow"><span>Year</span><span>2025</span></div>
+          <div class="mob-mlab">Deliverables</div>
+          <span class="mob-dtag">9-slide visuals</span><span class="mob-dtag">Brand consistency</span
+          ><span class="mob-dtag">Visual identity</span>
+          <br />
+          <a
+            class="mob-btn-bh"
+            href="https://www.behance.net/gallery/219929719/Social-Media-Design-Beloveth-Spa"
+            target="_blank"
+            rel="noopener"
+            ><i class="bi bi-behance"></i> View on Behance</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <div class="mob-pmodal" id="mob-modal-bcraft">
+      <div class="mob-mbox">
+        <div class="mob-mtop">
+          <div class="mob-mpull"></div>
+          <button class="mob-mclose" onclick="closeMobM('bcraft')"><i class="bi bi-x"></i></button>
+        </div>
+        <div class="mob-mhero"><img src="images/project-2.jpeg" alt="BCraft Music" /></div>
+        <div class="mob-mpad">
+          <div class="mob-mcat">Logo &amp; Brand Identity</div>
+          <div class="mob-mtitle">Logo &amp; Brand Identity — BCraft Music</div>
+          <div class="mob-mdesc">
+            <p>
+              A complete visual identity system for BCraft Music — a distinctive logomark paired with cohesive brand
+              guidelines that communicate energy and professionalism.
+            </p>
+            <p>True to the artist's vision from the first brief to the final brand system.</p>
+          </div>
+          <div class="mob-mlab">Project Details</div>
+          <div class="mob-mrow"><span>Client</span><span>BCraft Music</span></div>
+          <div class="mob-mrow"><span>Category</span><span>Brand Identity</span></div>
+          <div class="mob-mrow"><span>Tool</span><span>Adobe Photoshop</span></div>
+          <div class="mob-mrow"><span>Year</span><span>2025</span></div>
+          <div class="mob-mlab">Deliverables</div>
+          <span class="mob-dtag">Logo design</span><span class="mob-dtag">Brand guidelines</span
+          ><span class="mob-dtag">Colour palette</span><span class="mob-dtag">Typography</span>
+          <br />
+          <a
+            class="mob-btn-bh"
+            href="https://www.behance.net/gallery/242778063/Logo-Brand-Identity-Design-BCraft-Music"
+            target="_blank"
+            rel="noopener"
+            ><i class="bi bi-behance"></i> View on Behance</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <div class="mob-pmodal" id="mob-modal-pizza">
+      <div class="mob-mbox">
+        <div class="mob-mtop">
+          <div class="mob-mpull"></div>
+          <button class="mob-mclose" onclick="closeMobM('pizza')"><i class="bi bi-x"></i></button>
+        </div>
+        <div class="mob-mhero"><img src="images/project-3.jpeg" alt="Pizza Novar" /></div>
+        <div class="mob-mpad">
+          <div class="mob-mcat">Motion Graphics</div>
+          <div class="mob-mtitle">Pizza Novar — 10s Motion Graphics Promo</div>
+          <div class="mob-mdesc">
+            <p>
+              A punchy 10-second motion graphics promo capturing the brand's bold energy in a tight, social-ready
+              format.
+            </p>
+            <p>Designed to stop the scroll and leave a flavourful first impression on any platform.</p>
+          </div>
+          <div class="mob-mlab">Project Details</div>
+          <div class="mob-mrow"><span>Client</span><span>Pizza Novar</span></div>
+          <div class="mob-mrow"><span>Category</span><span>Motion Graphics</span></div>
+          <div class="mob-mrow"><span>Duration</span><span>10 seconds</span></div>
+          <div class="mob-mrow"><span>Year</span><span>2025</span></div>
+          <div class="mob-mlab">Deliverables</div>
+          <span class="mob-dtag">10s animated promo</span><span class="mob-dtag">Social format</span
+          ><span class="mob-dtag">Brand motion</span>
+          <br />
+          <a
+            class="mob-btn-bh"
+            href="https://www.behance.net/gallery/242727881/Pizza-Novar-10s-Motion-Graphics-Promo"
+            target="_blank"
+            rel="noopener"
+            ><i class="bi bi-behance"></i> View on Behance</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <div class="mob-pmodal" id="mob-modal-magazine">
+      <div class="mob-mbox">
+        <div class="mob-mtop">
+          <div class="mob-mpull"></div>
+          <button class="mob-mclose" onclick="closeMobM('magazine')"><i class="bi bi-x"></i></button>
+        </div>
+        <div class="mob-mhero"><img src="images/project-4.jpeg" alt="Magazine Covers" /></div>
+        <div class="mob-mpad">
+          <div class="mob-mcat">Editorial Design</div>
+          <div class="mob-mtitle">Editorial Design — Magazine Covers</div>
+          <div class="mob-mdesc">
+            <p>
+              Striking editorial covers balancing bold typography with clean compositional hierarchy. Each cover tells a
+              story at a glance.
+            </p>
+            <p>Compelling enough to stop a reader in their tracks — designed for both print and digital.</p>
+          </div>
+          <div class="mob-mlab">Project Details</div>
+          <div class="mob-mrow"><span>Category</span><span>Editorial Design</span></div>
+          <div class="mob-mrow"><span>Tool</span><span>Adobe Photoshop</span></div>
+          <div class="mob-mrow"><span>Year</span><span>2024</span></div>
+          <div class="mob-mlab">Deliverables</div>
+          <span class="mob-dtag">Magazine covers</span><span class="mob-dtag">Typography layout</span
+          ><span class="mob-dtag">Print-ready files</span>
+          <br />
+          <a
+            class="mob-btn-bh"
+            href="https://www.behance.net/gallery/210839107/Editorial-Design-Magazine-Covers"
+            target="_blank"
+            rel="noopener"
+            ><i class="bi bi-behance"></i> View on Behance</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- MORE ABOUT ME  -->
+    <section class="more-sec spad" id="more">
+      <div class="container">
+        <div class="more-header reveal">
+          <div class="more-label">More About Me</div>
+          <div class="more-big">Beyond the <em>design desk</em></div>
+          <p class="more-sub">
+            Outside of client work, Glory is a passionate painter, illustrator, and photographer. She finds inspiration
+            in everyday textures, human stories, and the natural world — all of which quietly inform her design
+            sensibility.
+          </p>
+          <div class="more-link-under">
+            <a href="https://linktr.ee/kreativekabin" target="_blank" rel="noopener" class="more-link">
+              Explore her artwork &amp; painting portfolio <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="more-carousel-wrap">
+        <div class="more-track">
+          <div class="more-img"><img src="images/more-2.jpeg" alt="Painting" /></div>
+          <div class="more-img"><img src="images/more-1.jpeg" alt="Photography" /></div>
+          <div class="more-img"><img src="images/more-3.jpeg" alt="Illustration" /></div>
+          <div class="more-img"><img src="images/more-4.jpeg" alt="Mentoring" /></div>
+          <div class="more-img"><img src="images/more-5.jpeg" alt="Colour" /></div>
+          <div class="more-img"><img src="images/more-6.jpg" alt="Creative" /></div>
+          <div class="more-img"><img src="images/more-8.jpeg" alt="Painting" /></div>
+          <div class="more-img"><img src="images/more-1.jpeg" alt="Photography" /></div>
+          <div class="more-img"><img src="images/more-7.jpeg" alt="Illustration" /></div>
+          <div class="more-img"><img src="images/more-2.jpeg" alt="Mentoring" /></div>
+          <div class="more-img"><img src="images/more-3.jpeg" alt="Colour" /></div>
+          <div class="more-img"><img src="images/more-7.jpeg" alt="Creative" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testi-sec spad">
+      <div class="container">
+        <div class="row align-items-end mb-4 reveal">
+          <div class="col-lg-6">
+            <div class="slabel">Kind Words</div>
+            <h2 class="stitle">What clients <em>say</em></h2>
+          </div>
+        </div>
+        <div class="testi-outer reveal">
+          <div class="testi-track" id="testiTrack">
+            <div class="tcard">
+              <div class="tquote">"</div>
+              <p class="ttext">
+                Glory brought our spa's vision to life in ways we never imagined. Our social media engagement tripled
+                within a month of the redesign.
+              </p>
+              <div class="tauthor">
+                <div class="tavatar" style="background: #c86090">BO</div>
+                <div>
+                  <div class="tname">Beauty Owner</div>
+                  <div class="trole">Beloveth Beauty World</div>
+                </div>
+              </div>
+            </div>
+            <div class="tcard">
+              <div class="tquote">"</div>
+              <p class="ttext">
+                The brand identity Glory created for BCraft is exactly who we are. It's more than a logo — it's our
+                story told visually from the first brief.
+              </p>
+              <div class="tauthor">
+                <div class="tavatar" style="background: #3080cc">BC</div>
+                <div>
+                  <div class="tname">Creative Director</div>
+                  <div class="trole">BCraft Music</div>
+                </div>
+              </div>
+            </div>
+            <div class="tcard">
+              <div class="tquote">"</div>
+              <p class="ttext">
+                Working with Glory is seamless. She's creative, communicative, and always delivers on time. The Hair
+                Ether rebrand was exactly what we needed to grow.
+              </p>
+              <div class="tauthor">
+                <div class="tavatar" style="background: #c87840">HE</div>
+                <div>
+                  <div class="tname">Founder</div>
+                  <div class="trole">Hair Ether Brand</div>
+                </div>
+              </div>
+            </div>
+            <div class="tcard">
+              <div class="tquote">"</div>
+              <p class="ttext">
+                Glory has been our creative backbone at Psalms Productions. Her design direction consistently raises the
+                quality of every project we put out.
+              </p>
+              <div class="tauthor">
+                <div class="tavatar" style="background: #40a040">PP</div>
+                <div>
+                  <div class="tname">Executive Producer</div>
+                  <div class="trole">Psalms Productions</div>
+                </div>
+              </div>
+            </div>
+            <div class="tcard">
+              <div class="tquote">"</div>
+              <p class="ttext">
+                The billboard design for our campaign was bold and stopped traffic. Confident composition, premium
+                aesthetic — exactly the outdoor impact we needed.
+              </p>
+              <div class="tauthor">
+                <div class="tavatar" style="background: #8840b0">WC</div>
+                <div>
+                  <div class="tname">Brand Manager</div>
+                  <div class="trole">Whisky Campaign</div>
+                </div>
+              </div>
+            </div>
+            <div class="tcard">
+              <div class="tquote">"</div>
+              <p class="ttext">
+                The 10-second promo was magnetic. Our social views doubled in the first week. Glory perfectly captured
+                our brand energy in motion.
+              </p>
+              <div class="tauthor">
+                <div class="tavatar" style="background: #cc6010">PN</div>
+                <div>
+                  <div class="tname">Marketing Lead</div>
+                  <div class="trole">Pizza Novar</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-nav mt-3">
+            <button class="t-btn" id="testiPrev"><i class="bi bi-chevron-left"></i></button>
+            <div class="testi-dots" id="testiDots"></div>
+            <button class="t-btn" id="testiNext"><i class="bi bi-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-sec spad" id="contact">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-6 reveal">
+            <div class="avail-b"><span class="badge-dot"></span>Currently Available</div>
+            <div class="cbig">
+              LET'S<br /><span class="c-outline">CREATE</span><br /><span class="c-accent">TOGETHER</span>
+            </div>
+            <p
+              class="mt-4 mb-2"
+              style="font-size: 0.88rem; line-height: 1.85; max-width: 400px; font-weight: 300; color: var(--muted)"
+            >
+              Have a project in mind? Reach out below. 👇
+            </p>
+            <div class="contact-icons">
+              <a class="c-icon-btn" href="/cdn-cgi/l/email-protection#cdaaa1a2bfb4aca9a8aba8a0a48daaa0aca4a1e3aea2a0"
+                ><div class="c-icon-circle"><i class="bi bi-envelope-fill"></i></div>
+                <span class="c-icon-label">Email</span></a
+              >
+              <a class="c-icon-btn" href="https://wa.me/2348166182231" target="_blank" rel="noopener"
+                ><div class="c-icon-circle"><i class="bi bi-whatsapp"></i></div>
+                <span class="c-icon-label">WhatsApp</span></a
+              >
+              <a class="c-icon-btn" href="#" target="_blank" rel="noopener"
+                ><div class="c-icon-circle"><i class="bi bi-linkedin"></i></div>
+                <span class="c-icon-label">LinkedIn</span></a
+              >
+              <a class="c-icon-btn" href="https://www.behance.net/gloryadefemi" target="_blank" rel="noopener"
+                ><div class="c-icon-circle"><i class="bi bi-behance"></i></div>
+                <span class="c-icon-label">Behance</span></a
+              >
+            </div>
+          </div>
+          <div class="col-lg-6 reveal rd1">
+            <div class="fcard">
+              <h3>Book a Consultation</h3>
+              <p class="fsub">Fill in the form .</p>
+              <form id="cForm" novalidate>
+                <div class="row g-2 mb-0">
+                  <div class="col-6 fgroup">
+                    <input type="text" class="fctl" name="firstName" placeholder="First name" required />
+                  </div>
+                  <div class="col-6 fgroup">
+                    <input type="text" class="fctl" name="lastName" placeholder="Last name" required />
+                  </div>
+                </div>
+                <div class="fgroup mt-2">
+                  <input type="email" class="fctl" name="email" placeholder="Email address" required />
+                </div>
+                <div class="fgroup mt-2">
+                  <select class="fctl" name="service" required>
+                    <option value="" disabled selected>I need help with...</option>
+                    <option>Social Media Design</option>
+                    <option>Brand Identity Design</option>
+                    <option>Motion Graphics</option>
+                    <option>Logo Design</option>
+                    <option>Editorial Design</option>
+                    <option>Poster / Billboard Design</option>
+                    <option>Rebranding</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="fgroup mt-2">
+                  <textarea
+                    class="fctl"
+                    name="message"
+                    placeholder="Tell me about your project..."
+                    rows="4"
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn-sub"><i></i> Send</button>
+              </form>
+              <p class="fsuccess-text" id="fSuccess">
+                <i class="bi bi-check-circle me-1"></i>Your message has been sent!
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container d-flex justify-content-between align-items-center flex-wrap gap-2">
+        <div class="flogo">Glory <em>Adefemi</em></div>
+        <p class="footer-copy">© 2026 · Creative Graphic Designer · Nigeria</p>
+      </div>
+    </footer>
+
+    <div class="watermark">Created by <span>Invide Studio.</span></div>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
